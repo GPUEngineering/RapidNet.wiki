@@ -4,7 +4,7 @@ Stochastic MPC for DWN
 Conceptual ER diagram
 -------------
 
-![ER](https://cloud.githubusercontent.com/assets/125415/24261577/b9164582-0ff7-11e7-8c73-7836b95ec01b.png)
+![ER](https://cloud.githubusercontent.com/assets/125415/24581700/ccc0ab74-1720-11e7-8e40-f77716f635ca.png)
 
 
 Flow of information
